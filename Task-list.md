@@ -1,9 +1,5 @@
 This is a task list for Team Santaku
 
-### Taku
-- [ ] a
-- [ ] b
-- [ ] 
 
 ### Haruki
 - [ ] takuchan
@@ -12,7 +8,18 @@ This is a task list for Team Santaku
 - [ ] 
 - [ ] 
 - [ ] 
+
+
 ### T.Y.
 - [ ] 
 - [ ] 
 - [ ] 
+
+
+### Taku
+- [ ] a
+- [ ] b
+- [ ] 
+
+
+

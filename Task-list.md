@@ -1,5 +1,4 @@
-Welcome to the 2025_11 wiki!
-
+This is a task list for Team Santaku
 - [ ] a
 - [ ] b
 - [ ] 

@@ -6,3 +6,9 @@ This is a task list for Team Santaku
 - [ ] takuchan
 - [ ] yukozan
 - [ ] 
+- [ ] 
+- [ ] 
+- [ ] 
+- [ ] 
+- [ ] 
+- [ ] 

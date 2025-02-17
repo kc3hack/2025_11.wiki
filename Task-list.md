@@ -2,12 +2,11 @@ This is a task list for Team Santaku
 
 
 ### Haruki
-- [ ] takuchan
-- [ ] yukozan
-- [ ] 
-- [ ] 
-- [ ] 
-- [ ] 
+- [ ] 起動画面(TOPページ)作成
+- [ ] mediapipe画面の連携準備(カメラ導入テスト)
+- [ ] スクレイピング用市区町村渡すために形式の修正
+- [ ] 現在地からの経路機能の実装
+- [ ] 矢のGIFアニメーション
 
 
 ### T.Y.

@@ -3,7 +3,7 @@ This is a task list for Team Santaku
 
 ### Haruki
 - [x] 海に飛んだ場合(市区町村NULL)の遷移
-- [ ] 区の場合の条件分岐付加
+- [x] 区の場合の条件分岐付加
 - [ ] mediapipe連携でポインタフォロー
 - [ ] UI修正(最終?)
 
